@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "strengthsmpfun.aternos.me",
-    "port": 46660,
+    "ip": "strengthsmpfun.mcsh.gg",
+    "port": 25565,
     "version": "1.20.1",
     "try-creative": false
   },
